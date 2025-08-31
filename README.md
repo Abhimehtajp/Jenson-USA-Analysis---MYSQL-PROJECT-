@@ -11,6 +11,9 @@ Inventory Management
 Key Insights
 Recommendations
 
+# Dataset Link:
+https://drive.google.com/drive/folders/1feFkClnYME7Be3kjmz-TD2PV1uVkXNAN
+
 # Project Goals
 Optimize Store and Staff Performance:
 Identify the total number of products sold by each store.
